@@ -1,0 +1,31 @@
+
+    <div class="row" >
+
+  <div class="col-md-4 ml-5">
+
+    <div class="d-flex justify-content-end mb-3">
+      <button routerLink="addproduct"
+      
+      mat-raised-button color="warn">
+        Add Products
+      </button>
+    </div>
+
+    <ul class="list-group">
+      <li 
+       (click)="gotoproducts(prod)"
+        *ngFor="let prod of productArr"
+        class="list-group-item">
+        {{prod.pname}} {{prod.id}}
+      </li>
+    </ul>
+
+  </div>
+
+ 
+  <div class="col-md-6 mt-5">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>
+<!-- (click)="onopenadd()" -->

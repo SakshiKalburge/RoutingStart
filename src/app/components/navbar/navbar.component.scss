@@ -1,0 +1,36 @@
+// .navbar-nav a{
+//     display: inline-block;
+//     padding: 0 20px;
+// }
+
+// a .navbar-brand{
+//     font-weight: 100;
+//     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+//     font-style: italic;
+// }
+
+.navbar-brand {
+font-weight: 700 !important;
+}
+.custom-navbar {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  padding: 12px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffd369 !important;
+  transform: scale(1.05);
+}
+
+.active-link {
+  border-bottom: 2px solid #ffd369;
+}
+

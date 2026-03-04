@@ -1,0 +1,17 @@
+ <div class="card">
+    <div class="card-body">
+        
+        The product is <strong>{{prodObj.pname}}</strong> and it's Status is <strong>{{prodObj.pstatus}}</strong> and canReturn
+        <strong>{{prodObj.canReturn}}</strong>
+    </div>
+   
+    <div class="card-footer d-flex justify-content-between">
+            <button 
+            
+           [routerLink]="['edit']"
+            mat-raised-button color="primary">Edit</button>
+             <button 
+             (click)="onRemove()"
+             mat-raised-button color="accent">Remove</button>
+    </div>
+</div> 
